@@ -2,4 +2,4 @@ User Story: As a user I would like to be able to move cards so that I have a bet
 Author: Natalie Suderman 
 
 - a Move is allowed if there are no other cards in that column
-- The only card that can be moved is the one in the last row
+- A card can be moved if it is the last card in the column
