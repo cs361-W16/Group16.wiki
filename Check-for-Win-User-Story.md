@@ -1,4 +1,4 @@
-User Story: As a user I would like the computer to check if the game is after over each move so that I can stop playing.
+User Story: As a user I would like the computer to check if the game is over each move so that I can stop playing.
 Author: Alex Craig
 
 Conversation
