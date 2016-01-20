@@ -3,3 +3,4 @@ Author: Natalie Suderman
 
 - This gives you the ability to win.
 - Moves should only be allowed if they are legal
+- a Move is allowed if there are no other cards in that column
