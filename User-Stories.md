@@ -1,0 +1,2 @@
+User Story: As a user I would like to be able to move cards so that I have a better chance of winning
+Author: Natalie Suderman 
