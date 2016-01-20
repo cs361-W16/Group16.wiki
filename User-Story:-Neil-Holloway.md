@@ -1,0 +1,1 @@
+Card: As a user I would like to be able to deal unique cards out of a deck that have not been dealt so that I know which cards are no longer available. Athor: Neil Holloway
